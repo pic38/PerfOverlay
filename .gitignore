@@ -1,0 +1,4 @@
+# Fichiers compiles : distribues via les Releases GitHub, pas dans le code
+*.exe
+*.pdb
+*.zip
